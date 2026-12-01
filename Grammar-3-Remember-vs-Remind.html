@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grammar Focus: Remember vs Remind | A2</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   ESL LESSON SHELL TEMPLATE v3.0
+   Brand: Navy/Gold · Georgia headings, Lato body
+   All colours as CSS variables · never hardcode inline
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:        #1B2D4F;
+  --gold:        #C9972C;
+  --gold-light:  #D4AC45;
+  --gold-bg:     #FDF6E3;
+  --slate:       #4A5568;
+  --grey-blue:   #6B7A8D;
+  --off-white:   #F7F9FC;
+  --light-grey:  #F0F4F8;
+  --border-grey: #D9E2EC;
+  --steel:       #B8C6D6;
+  --white:       #FFFFFF;
+  --green:       #1A6B4A;
+  --green-bg:    #E8F5EE;
+  --red:         #B91C1C;
+  --red-bg:      #FEE2E2;
+  --sky:         #2E86AB;
+  --sky-bg:      #EEF6FB;
+  --font-heading: Georgia, 'Times New Roman', serif;
+  --font-body:    'Lato', sans-serif;
+}
+
+body { font-family: var(--font-body); background: var(--off-white); color: var(--slate); min-height: 100vh; overflow-x: hidden; }
+
+/* SITE HEADER */
+.site-header { background: var(--navy); border-bottom: 2px solid var(--gold); }
+.site-header-inner { max-width: 900px; margin: 0 auto; padding: 12px 32px; display: flex; align-items: center; justify-content: center; }
+.site-header-brand { font-family: var(--font-heading); font-size: 22px; font-style: italic; color: var(--white); letter-spacing: 0.02em; opacity: 0.95; }
+
+/* HERO */
+.hero { background: var(--navy); position: relative; overflow: hidden; }
+.hero::before { content:''; position:absolute; top:-60px; right:-60px; width:320px; height:320px; border-radius:50%; background:rgba(44,130,173,0.14); }
+.hero::after  { content:''; position:absolute; bottom:-40px; left:40px; width:200px; height:200px; border-radius:50%; background:rgba(201,151,44,0.10); }
+.hero-inner { max-width:900px; margin:0 auto; padding:48px 32px 40px; position:relative; z-index:1; }
+.hero-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(201,151,44,0.15); border:1px solid rgba(201,151,44,0.4); border-radius:20px; padding:5px 14px; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:18px; }
+.hero-title { font-family:var(--font-heading); font-size:clamp(26px,5vw,40px); color:var(--white); line-height:1.15; margin-bottom:6px; }
+.hero-sub { font-size:14px; color:rgba(255,255,255,0.5); margin-bottom:28px; font-weight:300; }
+.hero-outcomes { background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.10); border-radius:10px; padding:18px 22px; display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+@media(max-width:600px){ .hero-outcomes{ grid-template-columns:1fr; } }
+.outcome-item { font-size:13px; color:var(--white); font-weight:400; }
+.outcome-item::before { content:'✓ '; color:var(--gold); font-weight:700; }
+.outcome-note { font-size:11px; color:rgba(255,255,255,0.4); font-style:italic; padding-left:14px; margin-top:2px; }
+.progress-wrap { background:rgba(255,255,255,0.08); height:3px; }
+.progress-fill { height:100%; background:linear-gradient(90deg,var(--sky),var(--gold)); transition:width 0.4s ease; }
+
+/* STEP NAVIGATION */
+.step-nav { background:var(--white); border-bottom:1px solid var(--border-grey); position:sticky; top:0; z-index:100; box-shadow:0 2px 10px rgba(0,0,0,0.05); }
+.step-nav-inner { max-width:900px; margin:0 auto; padding:0 32px; display:flex; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.step-btn { padding:13px 16px; border:none; background:none; border-bottom:3px solid transparent; font-family:var(--font-body); font-size:12px; font-weight:500; color:var(--grey-blue); cursor:pointer; white-space:nowrap; transition:all 0.15s; }
+.step-btn:hover { color:var(--sky); }
+.step-btn.active { border-bottom-color:var(--gold); color:var(--navy); font-weight:700; }
+
+/* MAIN */
+.main { max-width:900px; margin:0 auto; padding:36px 32px 80px; }
+@media(max-width:600px){ .main{ padding:20px 16px 60px; } }
+@keyframes fadeUp { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:translateY(0)} }
+.sc { animation:fadeUp 0.28s ease; }
+
+/* SECTION BADGE */
+.sec-badge { display:grid; grid-template-columns:52px 1fr auto; background:var(--navy); border-radius:8px; overflow:hidden; margin-bottom:24px; }
+.sec-badge-num { display:flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.07); font-family:var(--font-heading); font-size:22px; color:var(--gold); padding:16px; }
+.sec-badge-title { display:flex; align-items:center; padding:16px 20px; font-family:var(--font-heading); font-size:17px; color:var(--white); }
+.sec-badge-time { display:flex; align-items:center; padding:16px 20px; font-size:12px; color:rgba(255,255,255,0.45); font-style:italic; white-space:nowrap; }
+.gold-rule { height:2px; background:linear-gradient(90deg,var(--gold),var(--gold-light),transparent); border:none; margin:0 0 24px; }
+
+/* BOXES */
+.info-box { background:var(--off-white); border-top:2px solid var(--gold); border-bottom:2px solid var(--gold); border-left:4px solid var(--navy); border-right:1px solid var(--light-grey); padding:14px 18px; margin-bottom:20px; font-size:14px; line-height:1.7; color:var(--slate); }
+.info-box strong { color:var(--navy); }
+.tip-box { background:var(--off-white); border-left:4px solid var(--gold); padding:12px 16px; margin-bottom:20px; font-size:14px; line-height:1.7; color:var(--slate); }
+.tip-label { font-weight:700; color:var(--navy); margin-bottom:4px; font-size:13px; }
+.es-note { background:var(--gold-bg); border-left:3px solid var(--gold); border-radius:0 6px 6px 0; padding:10px 16px; font-size:13px; color:#7A5500; font-style:italic; margin-bottom:18px; line-height:1.6; }
+
+/* DATA TABLE */
+.data-table-wrap { background:var(--white); border:1px solid var(--border-grey); border-radius:10px; overflow:hidden; margin-bottom:20px; box-shadow:0 2px 10px rgba(0,0,0,0.04); }
+.data-table-head { display:grid; grid-template-columns:1fr 1fr; background:var(--navy); padding:12px 20px; gap:8px; }
+.data-table-head span { font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); font-weight:700; }
+.data-table-row { display:grid; grid-template-columns:1fr 1fr; padding:11px 20px; border-bottom:1px solid var(--light-grey); gap:8px; align-items:center; transition:background 0.12s; font-size:14px; }
+.data-table-row:last-child { border-bottom:none; }
+.data-table-row:hover { background:var(--light-grey); }
+.dt-es { color:var(--grey-blue); font-style:italic; }
+.dt-en { color:var(--navy); font-weight:700; }
+
+/* PATTERN BOX */
+.pattern-box { background:var(--white); border:1px solid var(--border-grey); border-radius:10px; overflow:hidden; margin-bottom:20px; }
+.pattern-box-head { background:var(--sky); padding:11px 20px; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--white); font-weight:700; }
+.pattern-box-head.gold { background:var(--gold); color:var(--navy); }
+.pattern-row { display:grid; grid-template-columns:1fr 1fr; padding:11px 20px; border-bottom:1px solid var(--light-grey); gap:10px; }
+.pattern-row:last-child { border-bottom:none; }
+@media(max-width:600px){ .pattern-row, .data-table-row, .data-table-head{ grid-template-columns:1fr; } }
+.pattern-form { font-size:13px; font-weight:700; color:var(--sky); margin-bottom:3px; }
+.pattern-en { font-size:14px; font-weight:500; color:var(--navy); }
+.pattern-es { font-size:13px; color:var(--grey-blue); font-style:italic; }
+
+/* EXAMPLES */
+.examples-wrap { margin-bottom:24px; }
+.examples-label { font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:10px; }
+.example-item { display:flex; align-items:baseline; gap:10px; padding:8px 0; border-bottom:1px dashed var(--border-grey); font-size:14px; flex-wrap:wrap; }
+.example-item:last-child { border-bottom:none; }
+.example-en { font-weight:500; color:var(--navy); font-style:italic; }
+.example-arrow { color:var(--steel); }
+.example-es { color:var(--grey-blue); font-size:13px; }
+
+/* TIMELINE (Step 4) */
+.timeline-wrap { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:20px; }
+@media(max-width:600px){ .timeline-wrap{ grid-template-columns:1fr; } }
+.timeline-card { background:var(--white); border:1px solid var(--border-grey); border-radius:10px; padding:18px; }
+.timeline-title { font-family:var(--font-heading); font-size:17px; color:var(--navy); margin-bottom:12px; }
+.timeline-row { display:flex; align-items:center; gap:8px; margin-bottom:12px; flex-wrap:wrap; }
+.tl-chip { padding:6px 12px; border-radius:16px; font-size:12px; font-weight:700; letter-spacing:0.5px; }
+.tl-chip.mem { background:var(--sky-bg); color:var(--sky); border:1px solid var(--sky); }
+.tl-chip.do  { background:var(--gold-bg); color:#7A5500; border:1px solid var(--gold); }
+.tl-arrow { color:var(--steel); font-weight:700; }
+.timeline-ex { font-size:14px; color:var(--navy); font-style:italic; margin-bottom:4px; }
+.timeline-es { font-size:13px; color:var(--grey-blue); }
+
+/* TEST BOX (Summary) */
+.test-box { background:var(--navy); border-radius:12px; padding:22px; margin-bottom:22px; }
+.test-label { font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:10px; }
+.test-main { font-family:var(--font-heading); font-size:20px; color:var(--white); line-height:1.5; margin-bottom:12px; }
+.test-main strong { color:var(--gold); }
+.test-ex { background:rgba(255,255,255,0.06); border-radius:7px; padding:9px 14px; font-size:13px; color:rgba(255,255,255,0.75); font-style:italic; margin-bottom:6px; }
+.test-ex strong { color:var(--gold); font-style:normal; }
+.test-ex s { color:rgba(255,255,255,0.4); }
+
+/* MISTAKE BOX + TAP TO REVEAL */
+.mistake-wrap { background:var(--white); border:1px solid var(--border-grey); border-radius:10px; padding:18px; margin-bottom:22px; }
+.mistake-label { font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#92400E; font-weight:700; margin-bottom:12px; }
+.mistake-wrong { display:flex; align-items:center; gap:10px; padding:9px 13px; background:var(--red-bg); border-radius:7px; font-size:14px; color:var(--red); margin-bottom:7px; font-style:italic; }
+.mistake-right { display:flex; align-items:center; gap:10px; padding:9px 13px; background:var(--green-bg); border-radius:7px; font-size:14px; color:var(--green); font-style:italic; }
+.rv-card { cursor:pointer; padding:10px; border:1px dashed var(--border-grey); border-radius:9px; margin-bottom:10px; transition:border-color 0.12s; }
+.rv-card:last-child { margin-bottom:0; }
+.rv-card:hover { border-color:var(--sky); }
+.rv-ans { display:none; }
+.rv-card.open .rv-ans { display:flex; }
+.rv-hint { font-size:12px; color:var(--sky); font-style:italic; padding-left:4px; }
+.rv-card.open .rv-hint { display:none; }
+
+/* PRACTICE CARDS */
+.pr-card { background:var(--white); border:1px solid var(--border-grey); border-radius:10px; padding:16px 18px; margin-bottom:12px; cursor:pointer; transition:border-color 0.12s; }
+.pr-card:hover { border-color:var(--sky); }
+.pr-top { display:flex; gap:10px; align-items:flex-start; }
+.pr-num { background:var(--navy); color:var(--gold); border-radius:5px; padding:3px 10px; font-size:11px; font-weight:700; flex-shrink:0; margin-top:2px; }
+.pr-type { font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:3px; }
+.pr-prompt { font-size:15px; color:var(--navy); line-height:1.5; }
+.pr-ans { display:none; margin-top:12px; padding:9px 13px; background:var(--green-bg); color:var(--green); border-radius:7px; font-size:14px; line-height:1.5; }
+.pr-card.open .pr-ans { display:block; }
+.pr-tap { font-size:12px; color:var(--sky); font-style:italic; margin-top:8px; }
+.pr-card.open .pr-tap { display:none; }
+
+/* QUICK CHECK HEADING */
+.qc-head { display:flex; align-items:center; gap:10px; margin:30px 0 14px; }
+.qc-head-label { font-family:var(--font-heading); font-size:19px; color:var(--navy); }
+.qc-head-line { flex:1; height:1px; background:var(--border-grey); }
+
+/* QUIZ CARDS */
+.q-card { background:var(--white); border:1px solid var(--border-grey); border-radius:12px; padding:22px; margin-bottom:14px; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+.q-top { display:flex; gap:12px; align-items:flex-start; margin-bottom:14px; }
+.q-num { background:var(--navy); color:var(--gold); border-radius:5px; padding:3px 10px; font-size:11px; font-weight:700; white-space:nowrap; flex-shrink:0; margin-top:2px; }
+.q-text { font-size:15px; font-weight:500; color:var(--navy); line-height:1.5; }
+.q-options { display:flex; flex-direction:column; gap:8px; }
+.q-opt { padding:10px 15px; border:1.5px solid var(--border-grey); border-radius:7px; background:var(--off-white); font-size:14px; color:var(--navy); cursor:pointer; transition:all 0.12s; text-align:left; font-family:var(--font-body); display:flex; align-items:center; gap:10px; }
+.q-opt:hover:not(:disabled) { border-color:var(--sky); background:var(--sky-bg); }
+.q-opt.selected { border-color:var(--sky); background:var(--sky-bg); }
+.q-opt.correct { border-color:var(--green); background:var(--green-bg); color:var(--green); font-weight:500; }
+.q-opt.wrong   { border-color:var(--red);   background:var(--red-bg);   color:var(--red); }
+.q-opt:disabled { cursor:default; }
+.opt-letter { width:22px; height:22px; border-radius:50%; background:var(--border-grey); font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; transition:all 0.12s; }
+.q-opt.correct .opt-letter { background:var(--green); color:var(--white); }
+.q-opt.wrong   .opt-letter { background:var(--red);   color:var(--white); }
+.q-opt.selected .opt-letter { background:var(--sky);  color:var(--white); }
+.q-feedback { margin-top:10px; padding:9px 13px; border-radius:7px; font-size:13px; line-height:1.5; }
+.q-feedback.correct { background:var(--green-bg); color:var(--green); }
+.q-feedback.wrong   { background:var(--red-bg);   color:var(--red); }
+
+/* SCORE + RESULTS */
+.score-bar { background:var(--white); border:1px solid var(--border-grey); border-radius:10px; padding:14px 18px; margin-bottom:20px; display:flex; align-items:center; gap:14px; }
+.score-label { font-size:12px; color:var(--grey-blue); font-weight:700; white-space:nowrap; }
+.score-track { flex:1; height:7px; background:var(--light-grey); border-radius:4px; overflow:hidden; }
+.score-fill  { height:100%; background:linear-gradient(90deg,var(--sky),var(--green)); border-radius:4px; transition:width 0.5s ease; }
+.score-count { font-size:14px; font-weight:700; color:var(--navy); white-space:nowrap; min-width:48px; text-align:right; }
+.quiz-result { background:var(--navy); border-radius:12px; padding:30px; text-align:center; margin-top:22px; }
+.result-score { font-family:var(--font-heading); font-size:52px; color:var(--gold); margin-bottom:8px; }
+.result-label { font-size:18px; color:var(--white); margin-bottom:6px; }
+.result-msg   { font-size:14px; color:rgba(255,255,255,0.5); font-style:italic; }
+.result-btns { display:flex; gap:12px; justify-content:center; margin-top:24px; flex-wrap:wrap; }
+.result-btn { padding:12px 28px; border-radius:8px; font-family:var(--font-body); font-size:13px; font-weight:700; cursor:pointer; }
+.result-btn.gold { background:var(--gold); color:var(--navy); border:none; }
+.result-btn.ghost { background:rgba(255,255,255,0.1); color:var(--white); border:1px solid rgba(255,255,255,0.25); }
+.mini-result { background:var(--sky-bg); border:1px solid var(--sky); border-radius:8px; padding:12px 16px; font-size:14px; color:var(--navy); margin-top:6px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+.quiz-intro { background:var(--navy); border-radius:12px; padding:22px; margin-bottom:22px; display:flex; align-items:center; gap:18px; }
+.quiz-intro-icon { font-size:34px; flex-shrink:0; }
+.quiz-intro h3 { font-family:var(--font-heading); font-size:21px; color:var(--white); margin-bottom:4px; }
+.quiz-intro p  { font-size:13px; color:rgba(255,255,255,0.5); font-style:italic; }
+
+/* BUTTONS */
+.check-btn { padding:10px 18px; background:var(--navy); color:var(--white); border:none; border-radius:6px; font-family:var(--font-body); font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; cursor:pointer; transition:background 0.15s; white-space:nowrap; }
+.check-btn:hover { background:var(--sky); }
+.check-btn:disabled { opacity:0.4; cursor:default; }
+.btn-ghost { padding:8px 16px; background:var(--white); color:var(--navy); border:1.5px solid var(--border-grey); border-radius:6px; font-family:var(--font-body); font-size:12px; font-weight:700; cursor:pointer; }
+.btn-ghost:hover { border-color:var(--sky); color:var(--sky); }
+
+/* NAV FOOTER */
+.nav-footer { display:flex; justify-content:space-between; align-items:center; margin-top:40px; padding-top:22px; border-top:1px solid var(--border-grey); gap:12px; }
+.nav-btn { padding:11px 24px; border-radius:7px; font-family:var(--font-body); font-size:13px; font-weight:600; cursor:pointer; border:none; transition:all 0.18s; }
+.nav-prev { background:var(--white); color:var(--navy); border:1.5px solid var(--border-grey); }
+.nav-prev:hover:not(:disabled) { border-color:var(--gold); color:var(--navy); }
+.nav-prev:disabled { opacity:0.35; cursor:default; }
+.nav-next { background:var(--navy); color:var(--white); }
+.nav-next:hover:not(:disabled) { background:var(--gold); color:var(--navy); }
+.nav-next:disabled { background:var(--border-grey); cursor:default; }
+.nav-center { font-size:12px; color:var(--grey-blue); }
+
+/* UTILITIES */
+.sec-intro { font-size:15px; color:var(--slate); margin-bottom:18px; line-height:1.7; }
+.h-serif { font-family:var(--font-heading); font-size:20px; color:var(--navy); margin:8px 0 12px; }
+
+/* SITE FOOTER */
+.site-footer { background: var(--navy); border-top: 1px solid rgba(201,151,44,0.3); margin-top: 60px; }
+.site-footer-inner { max-width: 900px; margin: 0 auto; padding: 20px 32px; display: flex; flex-direction: column; gap: 6px; }
+.site-footer-credit { font-family: var(--font-body); font-size: 12px; color: rgba(255,255,255,0.75); }
+.site-footer-credit strong { color: var(--gold); font-weight: 700; }
+.site-footer-credit a { color: var(--gold-light); text-decoration: none; }
+.site-footer-credit a:hover { text-decoration: underline; }
+.site-footer-legal { font-family: var(--font-body); font-size: 10px; color: rgba(255,255,255,0.35); line-height: 1.7; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 10px; margin-top: 4px; }
+</style>
+</head>
+<body>
+
+<!-- PERMANENT SITE HEADER -->
+<header class="site-header">
+  <div class="site-header-inner">
+    <div class="site-header-brand">Corporate English: From Foundations to Fluency</div>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Grammar Focus · A2</div>
+    <h1 class="hero-title">Remember vs Remind</h1>
+    <p class="hero-sub">A standalone grammar mini-lesson · workplace and everyday English · 40 min</p>
+    <div class="hero-outcomes">
+      <div><div class="outcome-item">Choose correctly between remember and remind</div><div class="outcome-note">Elegir correctamente entre remember y remind</div></div>
+      <div><div class="outcome-item">Use the main patterns: remind someone to / about / of / that</div><div class="outcome-note">Usar las estructuras principales de remind</div></div>
+      <div><div class="outcome-item">Tell the difference between remember to do and remember doing</div><div class="outcome-note">Diferenciar remember to do y remember doing</div></div>
+      <div><div class="outcome-item">Avoid the most common Spanish-to-English mistakes</div><div class="outcome-note">Evitar los errores más comunes de español a inglés</div></div>
+    </div>
+  </div>
+  <div class="progress-wrap">
+    <div class="progress-fill" id="progressBar" style="width:0%"></div>
+  </div>
+</div>
+
+<!-- STEP NAV -->
+<div class="step-nav">
+  <div class="step-nav-inner" id="stepNav"></div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main" id="mainContent"></div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     SINGLE SCRIPT BLOCK · all JavaScript lives here.
+     STEPS populated at the bottom, after all renderers. render() last.
+     ↓↓↓  LESSON CONTENT START
+     ═══════════════════════════════════════════════════════════════════ -->
+<script>
+
+// ── STATE ─────────────────────────────────────────────────
+let currentStep = 0;
+let STEPS = []; // populated at the bottom
+
+// ── NAVIGATION ENGINE ─────────────────────────────────────
+function getProgress(i) {
+  return STEPS.length === 1 ? 100 : Math.round(((i + 1) / STEPS.length) * 100);
+}
+function goTo(i) { currentStep = i; render(); window.scrollTo(0,0); }
+function navFooter() {
+  const isFirst = currentStep === 0;
+  const isLast  = currentStep === STEPS.length - 1;
+  const prevLabel = isFirst ? '← Previous' : '← ' + STEPS[currentStep-1].label.replace(/^\d+\.\s*/,'');
+  const nextLabel = isLast  ? 'Complete ✓'  : STEPS[currentStep+1].label.replace(/^\d+\.\s*/,'') + ' →';
+  return `<div class="nav-footer">
+    <button class="nav-btn nav-prev" ${isFirst?'disabled':`onclick="goTo(${currentStep-1})"`}>${prevLabel}</button>
+    <span class="nav-center">${currentStep+1} of ${STEPS.length}</span>
+    <button class="nav-btn nav-next" ${isLast?'disabled':`onclick="goTo(${currentStep+1})"`}>${nextLabel}</button>
+  </div>`;
+}
+function render() {
+  document.getElementById('stepNav').innerHTML = STEPS
+    .map((s,i) => `<button class="step-btn ${i===currentStep?'active':''}" onclick="goTo(${i})">${s.label}</button>`)
+    .join('');
+  document.getElementById('mainContent').innerHTML = STEPS[currentStep].fn();
+  document.getElementById('progressBar').style.width = getProgress(currentStep) + '%';
+}
+
+function secBadge(num, title, time) {
+  return `<div class="sec-badge">
+      <div class="sec-badge-num">${num}</div>
+      <div class="sec-badge-title">${title}</div>
+      <div class="sec-badge-time">${time}</div>
+    </div>
+    <hr class="gold-rule">`;
+}
+
+
+// ── LESSON DATA ───────────────────────────────────────────
+
+// Step 1 · Try It First (diagnostic)
+const PRE = [
+  { q:"Can you ___ me to call the client at 4?", opts:["remember","remind"], answer:1, fb:"Someone helps another person remember, so use <strong>remind</strong>." },
+  { q:"Sorry, I don't ___ his name.", opts:["remember","remind"], answer:0, fb:"The memory is in your own head: <strong>remember</strong>." },
+  { q:"Please ___ to switch off the projector.", opts:["remember","remind"], answer:0, fb:"No other person helps you. You do the remembering: <strong>remember to</strong>." },
+  { q:"This office ___ me of my first job.", opts:["remembers","reminds"], answer:1, fb:"<strong>Remind someone of</strong> = it looks or feels similar." },
+  { q:"Do you ___ the meeting with the Tokyo team last year?", opts:["remember","remind"], answer:0, fb:"A memory in your head: <strong>remember</strong>." },
+  { q:"Thanks for ___ me about the deadline!", opts:["remembering","reminding"], answer:1, fb:"You helped me remember: <strong>reminding me</strong>." },
+  { q:"I can never ___ the Wi-Fi password.", opts:["remember","remind"], answer:0, fb:"Your own memory: <strong>remember</strong>." },
+  { q:"My phone ___ me about every meeting.", opts:["remembers","reminds"], answer:1, fb:"Things can remind you too: a phone, an alarm, a photo." },
+  { q:"___ me what time the call is, please.", opts:["Remember","Remind"], answer:1, fb:"You want the other person to help you: <strong>Remind me</strong>." },
+  { q:"I ___ sending the invoice, but it isn't in the system.", opts:["remember","remind"], answer:0, fb:"A memory of a past action: <strong>remember + -ing</strong>. You will see this in Step 4." },
+];
+
+// Step 2 · Remember: quick check
+const M1 = [
+  { q:"Does <em>remember</em> need another person to help you?", opts:["Yes","No"], answer:1, fb:"No. With <strong>remember</strong>, the information comes from your own head." },
+  { q:"Correct or incorrect? <em>I remember of that project.</em>", opts:["Correct","Incorrect"], answer:1, fb:"Incorrect. Remember has no <strong>of</strong>: <em>I remember that project.</em>" },
+  { q:"If I ___ correctly, the report is due Friday.", opts:["remember","remind","remember of"], answer:0, fb:"<strong>If I remember correctly</strong> is a very useful phrase at work." },
+];
+
+// Step 3 · Remind: quick check
+const M2 = [
+  { q:"Remind me ___ send the agenda.", opts:["to","of","about"], answer:0, fb:"remind + person + <strong>to</strong> + verb." },
+  { q:"She reminds me ___ my old manager.", opts:["to","of","about"], answer:1, fb:"remind + person + <strong>of</strong> = she is similar to my old manager." },
+  { q:"Correct or incorrect? <em>Remind to me tomorrow.</em>", opts:["Correct","Incorrect"], answer:1, fb:"Incorrect. The person comes directly after remind: <em>Remind me tomorrow.</em>" },
+];
+
+// Step 4 · To or -ing: quick check
+const M3 = [
+  { q:"<em>I remember calling him.</em> Did the call happen?", opts:["Yes, in the past","Not yet"], answer:0, fb:"<strong>remember + -ing</strong> = a memory of something you already did." },
+  { q:"<em>Remember to call him.</em> Did the call happen?", opts:["Yes, in the past","Not yet"], answer:1, fb:"<strong>remember + to</strong> = a task you still need to do." },
+  { q:"I remember ___ that email on Monday.", opts:["to send","sending"], answer:1, fb:"Monday is in the past. It is a memory: <strong>sending</strong>." },
+];
+
+// Step 7 · Final Quiz
+const FINAL = [
+  { q:"My calendar ___ me about meetings 15 minutes before.", opts:["remembers","reminds","remembers to"], answer:1, fb:"The calendar helps me remember: <strong>reminds me</strong>." },
+  { q:"Sorry, I don't ___ your name.", opts:["remember","remind","remember of"], answer:0, fb:"Your own memory, and no <strong>of</strong>." },
+  { q:"Could you ___ Hiroshi to sign the contract?", opts:["remember","remind","remind to"], answer:1, fb:"remind + person + to: <strong>remind Hiroshi to sign</strong>." },
+  { q:"This café ___ me of a place in Lisbon.", opts:["remembers","reminds","remember"], answer:1, fb:"It is similar to a place in Lisbon: <strong>reminds me of</strong>." },
+  { q:"___ to save your work before you log off.", opts:["Remember","Remind","Remind to"], answer:0, fb:"An instruction for you to do something: <strong>Remember to</strong>." },
+  { q:"I ___ meeting Ms. Okafor at the conference in 2024.", opts:["remember","remind","remind of"], answer:0, fb:"A memory of the past: <strong>remember + -ing</strong>." },
+  { q:"Thanks for the ___! I almost forgot.", opts:["remember","reminder","remind"], answer:1, fb:"The noun is <strong>reminder</strong>." },
+  { q:"If I ___ correctly, the deadline is Friday.", opts:["remind","remember","reminder"], answer:1, fb:"Fixed phrase: <strong>If I remember correctly</strong>." },
+  { q:"He reminded me ___ send the invoice.", opts:["of","about","to"], answer:2, fb:"remind + person + <strong>to</strong> + verb." },
+  { q:"Please remember ___ the door.", opts:["to lock","locking"], answer:0, fb:"A task you still need to do: <strong>remember to lock</strong>." },
+  { q:"I ___ that the office closes early on Fridays.", opts:["remember","remind","remind to"], answer:0, fb:"No person after the verb, so not remind: <strong>I remember that…</strong>" },
+  { q:"Which sentence is correct?", opts:["Remember me to call.","Remind me to call.","Remind to me to call."], answer:1, fb:"<strong>Remind me to call.</strong> The person comes directly after remind." },
+];
+
+// Step 6 · Practice (tap to reveal)
+const PRACTICE = [
+  { type:"Fix the mistake", prompt:"Can you remember me to book the room?", ans:"Can you <strong>remind</strong> me to book the room?" },
+  { type:"Complete", prompt:"Just a quick ___ that timesheets are due today.", ans:"Just a quick <strong>reminder</strong> that timesheets are due today." },
+  { type:"Fix the mistake", prompt:"I don't remember of the client's name.", ans:"I don't remember the client's name. <em>(no \"of\")</em>" },
+  { type:"Translate", prompt:"Recuérdame llamar a Kenji.", ans:"<strong>Remind me to call</strong> Kenji." },
+  { type:"Fix the mistake", prompt:"Her laugh remembers me of my sister.", ans:"Her laugh <strong>reminds</strong> me of my sister." },
+  { type:"Translate", prompt:"¿Te acuerdas de la contraseña?", ans:"Do you <strong>remember</strong> the password?" },
+  { type:"Complete", prompt:"I clearly remember ___ (lock) the door.", ans:"I clearly remember <strong>locking</strong> the door." },
+  { type:"Fix the mistake", prompt:"Please remind to Amara about the training.", ans:"Please <strong>remind Amara</strong> about the training." },
+  { type:"Translate", prompt:"Te recuerdo que la reunión empieza a las 10.", ans:"<strong>Just a reminder that</strong> the meeting starts at 10.<br>or: <strong>I'd like to remind you that</strong> the meeting starts at 10." },
+  { type:"Complete", prompt:"Don't forget! ___ to bring your ID badge.", ans:"<strong>Remember</strong> to bring your ID badge." },
+];
+
+
+// ── MC ENGINE (independent state per section prefix) ─────
+const MC = { pre: PRE, m1: M1, m2: M2, m3: M3, final: FINAL };
+const mcState = { pre: {}, m1: {}, m2: {}, m3: {}, final: {} };
+const RERENDER = {}; // prefix → renderer, filled at the bottom
+
+function mcAnswered(p) { return Object.values(mcState[p]).filter(s => s.revealed).length; }
+function mcScore(p) {
+  let s = 0;
+  MC[p].forEach((q,i) => { const st = mcState[p][i]; if (st && st.revealed && st.selected === q.answer) s++; });
+  return s;
+}
+function mcSelect(p, i, j) {
+  if (!mcState[p][i]) mcState[p][i] = {};
+  if (mcState[p][i].revealed) return;
+  mcState[p][i].selected = j;
+  rerenderSection(p);
+}
+function mcReveal(p, i) {
+  const st = mcState[p][i];
+  if (!st || st.selected === undefined) return;
+  st.revealed = true;
+  rerenderSection(p);
+}
+function mcRetry(p) {
+  MC[p].forEach((q,i) => { const st = mcState[p][i]; if (st && st.revealed && st.selected !== q.answer) delete mcState[p][i]; });
+  rerenderSection(p);
+  setTimeout(() => {
+    const first = MC[p].findIndex((_,i) => !mcState[p][i] || !mcState[p][i].revealed);
+    const el = document.getElementById(p + '-q' + first);
+    if (el) el.scrollIntoView({ behavior:'smooth', block:'center' });
+  }, 100);
+}
+function mcReset(p) { mcState[p] = {}; rerenderSection(p); }
+function rerenderSection(p) {
+  // Calls the target renderer directly, not render()
+  const fn = RERENDER[p];
+  if (fn && STEPS[currentStep].fn === fn) document.getElementById('mainContent').innerHTML = fn();
+}
+
+function renderMCQ(p, q, i, label) {
+  const s = mcState[p][i] || {};
+  const rev = s.revealed;
+  const letters = ['A','B','C','D'];
+  const opts = q.opts.map((opt,j) => {
+    let cls = 'q-opt';
+    if (rev) { if (j === q.answer) cls += ' correct'; else if (s.selected === j) cls += ' wrong'; }
+    else if (s.selected === j) cls += ' selected';
+    return `<button class="${cls}" onclick="mcSelect('${p}',${i},${j})" ${rev?'disabled':''}><span class="opt-letter">${letters[j]}</span>${opt}</button>`;
+  }).join('');
+  return `<div class="q-card" id="${p}-q${i}">
+    <div class="q-top">
+      <span class="q-num">${label}${i+1}</span>
+      <div class="q-text">${q.q}</div>
+    </div>
+    <div class="q-options">${opts}</div>
+    ${!rev ? `<div style="margin-top:12px;text-align:right"><button class="check-btn" onclick="mcReveal('${p}',${i})" ${s.selected===undefined?'disabled':''}>Check</button></div>` : ''}
+    ${rev ? `<div class="q-feedback ${s.selected===q.answer?'correct':'wrong'}">${s.selected===q.answer?'✅ Correct! ':'❌ Not quite. '}${q.fb}</div>` : ''}
+  </div>`;
+}
+
+function renderMiniCheck(p) {
+  const done = mcAnswered(p) === MC[p].length;
+  return `<div class="qc-head"><span class="qc-head-label">✏️ Quick Check</span><span class="qc-head-line"></span></div>
+    ${MC[p].map((q,i) => renderMCQ(p, q, i, 'C')).join('')}
+    ${done ? `<div class="mini-result"><span><strong>${mcScore(p)} / ${MC[p].length}</strong> · ${mcScore(p)===MC[p].length?'¡Muy bien! Sigue al siguiente paso.':'Revisa la explicación y vuelve a intentarlo.'}</span><button class="btn-ghost" onclick="mcReset('${p}')">↺ Try again</button></div>` : ''}`;
+}
+
+function renderScoredQuiz(p, introTitle, introSub) {
+  const total = MC[p].length;
+  const answered = mcAnswered(p);
+  const score = mcScore(p);
+  const allDone = answered === total;
+  const wrong = total - score;
+  return `<div class="quiz-intro">
+      <div class="quiz-intro-icon">🎯</div>
+      <div><h3>${introTitle}</h3><p>${introSub}</p></div>
+    </div>
+    <div class="score-bar">
+      <span class="score-label">Progress</span>
+      <div class="score-track"><div class="score-fill" style="width:${(answered/total)*100}%"></div></div>
+      <span class="score-count">${answered} / ${total}</span>
+    </div>
+    ${MC[p].map((q,i) => renderMCQ(p, q, i, 'Q')).join('')}
+    ${allDone ? `<div class="quiz-result">
+      <div class="result-score">${score} / ${total}</div>
+      <div class="result-label">${p==='pre'
+        ? (score===total?'🎉 ¡Excelente! You already know a lot.':"Good start! Now let's learn the rules.")
+        : (score===total?'🎉 ¡Perfecto! You know remember vs remind.':score>=total*0.8?'¡Excelente! Almost perfect.':'Keep practising. ¡Tú puedes!')}</div>
+      <div class="result-msg">${p==='pre'
+        ? 'Continúa con el paso 2 para ver la explicación.'
+        : (score===total?'Outstanding work. A perfect score!':'Revisa los pasos donde tuviste errores y vuelve a intentarlo.')}</div>
+      <div class="result-btns">
+        ${score<total?`<button class="result-btn gold" onclick="mcRetry('${p}')">↺ Retry ${wrong} Wrong Answer${wrong===1?'':'s'}</button>`:''}
+        ${p==='pre'?`<button class="result-btn ghost" onclick="goTo(1)">Go to Step 2 →</button>`:`<button class="result-btn ghost" onclick="goTo(0)">← Review Lesson</button>`}
+      </div>
+    </div>` : ''}`;
+}
+
+
+// ── TAP-TO-REVEAL ENGINE ──────────────────────────────────
+const revealed = {};
+function toggleReveal(id) {
+  revealed[id] = !revealed[id];
+  const el = document.getElementById('rv-' + id);
+  if (el) el.classList.toggle('open', !!revealed[id]);
+}
+function mistakeCard(id, wrong, right) {
+  return `<div class="rv-card ${revealed[id]?'open':''}" id="rv-${id}" onclick="toggleReveal('${id}')">
+    <div class="mistake-wrong">✗ ${wrong}</div>
+    <div class="rv-hint">👆 Toca para ver la versión correcta</div>
+    <div class="mistake-right rv-ans">✓ ${right}</div>
+  </div>`;
+}
+function mistakeBox(items) {
+  return `<div class="mistake-wrap">
+    <div class="mistake-label">⚠️ Common mistakes · Errores comunes</div>
+    ${items.map(m => mistakeCard(m[0], m[1], m[2])).join('')}
+  </div>`;
+}
+
+
+// ── SECTION RENDERERS ─────────────────────────────────────
+
+function renderTryItFirst() {
+  return `<div class="sc">
+    ${secBadge(1, 'Try It First', '6 min')}
+    <div class="es-note">Antes de la explicación, intenta responder con lo que ya sabes. No te preocupes si te equivocas, es solo para ver dónde estás.</div>
+    <div class="info-box">En español usamos <strong>recordar</strong> para dos ideas diferentes: <em>Recuerdo su nombre</em> y <em>Recuérdame llamar</em>. En inglés son dos verbos distintos: <strong>remember</strong> y <strong>remind</strong>. ¡Por eso es tan fácil confundirlos!</div>
+    ${renderScoredQuiz('pre', '¿Remember o remind?', PRE.length + ' questions · Choose the correct word')}
+    ${navFooter()}
+  </div>`;
+}
+
+function renderRemember() {
+  return `<div class="sc">
+    ${secBadge(2, 'REMEMBER', '5 min')}
+    <div class="es-note">REMEMBER = <strong>recordar / acordarse de</strong>. La información viene de TU cabeza. No hay otra persona que te ayude.</div>
+
+    <div class="pattern-box">
+      <div class="pattern-box-head">Patterns · Estructuras</div>
+      <div class="pattern-row"><div><div class="pattern-form">remember + something</div><div class="pattern-en">I remember her name.</div></div><div class="pattern-es">Recuerdo su nombre.</div></div>
+      <div class="pattern-row"><div><div class="pattern-form">remember + that…</div><div class="pattern-en">I remember that the office closes at 6.</div></div><div class="pattern-es">Recuerdo que la oficina cierra a las 6.</div></div>
+      <div class="pattern-row"><div><div class="pattern-form">remember + question word</div><div class="pattern-en">I don't remember where I parked.</div></div><div class="pattern-es">No recuerdo dónde parqueé.</div></div>
+      <div class="pattern-row"><div><div class="pattern-form">remember + question word</div><div class="pattern-en">Do you remember what Priya said?</div></div><div class="pattern-es">¿Te acuerdas de lo que dijo Priya?</div></div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-label">🪤 Trampa del español</div>
+      <em>Acordarse <strong>de</strong></em> tiene "de", pero <strong>remember no lleva "of"</strong>.<br>
+      ✗ <em>I don't remember of the meeting.</em> &nbsp;→&nbsp; ✓ <em>I don't remember the meeting.</em>
+    </div>
+
+    <div class="examples-wrap">
+      <div class="examples-label">Useful at work · Útil en el trabajo</div>
+      <div class="example-item"><span class="example-en">If I remember correctly, the deadline is Friday.</span><span class="example-arrow">→</span><span class="example-es">Si no me equivoco, la fecha límite es el viernes.</span></div>
+      <div class="example-item"><span class="example-en">As far as I remember, the client said yes.</span><span class="example-arrow">→</span><span class="example-es">Por lo que recuerdo, el cliente dijo que sí.</span></div>
+    </div>
+
+    ${mistakeBox([
+      ['r1', "I don't remember of his email.", "I don't remember his email."],
+      ['r2', "I remind the meeting very well.", "I remember the meeting very well."],
+      ['r3', "Do you remember me the password?", "Do you remember the password?"],
+    ])}
+
+    ${renderMiniCheck('m1')}
+    ${navFooter()}
+  </div>`;
+}
+
+function renderRemind() {
+  return `<div class="sc">
+    ${secBadge(3, 'REMIND', '7 min')}
+    <div class="es-note">REMIND = <strong>hacer que otra persona recuerde</strong>. Siempre hay alguien (o algo) que ayuda: una persona, una alarma, una foto. Después de <em>remind</em> va directamente la PERSONA: <em>remind me, remind Carlos, remind the team</em>.</div>
+
+    <div class="pattern-box">
+      <div class="pattern-box-head">Patterns · Estructuras</div>
+      <div class="pattern-row"><div><div class="pattern-form">remind + person + to + verb</div><div class="pattern-en">Remind me to call Kenji.</div></div><div class="pattern-es">Recuérdame llamar a Kenji.</div></div>
+      <div class="pattern-row"><div><div class="pattern-form">remind + person + about + thing</div><div class="pattern-en">My assistant reminded me about the dentist.</div></div><div class="pattern-es">Mi asistente me recordó la cita con el dentista.</div></div>
+      <div class="pattern-row"><div><div class="pattern-form">remind + person + that…</div><div class="pattern-en">I'd like to remind you that the office is closed on Friday.</div></div><div class="pattern-es">Les recuerdo que la oficina está cerrada el viernes.</div></div>
+      <div class="pattern-row"><div><div class="pattern-form">remind + person + of + person/thing</div><div class="pattern-en">You remind me of my brother.</div></div><div class="pattern-es">Me recuerdas a mi hermano. (= te pareces a él)</div></div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-label">💡 About, to u of?</div>
+      Para <strong>tareas y eventos</strong>, usa <strong>to</strong> (+ verbo) o <strong>about</strong> (+ cosa). Usa <strong>of</strong> cuando algo o alguien <strong>se parece</strong> a otra cosa: <em>This song reminds me of Cali.</em>
+    </div>
+
+    <div class="info-box"><strong>The noun: reminder</strong> (recordatorio)<br>
+      a friendly reminder · set a reminder · send a reminder<br>
+      <em>Just a quick reminder that timesheets are due today.</em>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-label">🚫 Regla clave</div>
+      No pongas "to" antes de la persona.<br>
+      ✗ <em>Remind to me</em> / <em>Remind to Carlos</em> &nbsp;→&nbsp; ✓ <em>Remind me</em> / <em>Remind Carlos</em>
+    </div>
+
+    ${mistakeBox([
+      ['d1', "Can you remember me to book the room?", "Can you remind me to book the room?"],
+      ['d2', "This song remembers me of Cali.", "This song reminds me of Cali."],
+      ['d3', "Please remind to Amara about the training.", "Please remind Amara about the training."],
+    ])}
+
+    ${renderMiniCheck('m2')}
+    ${navFooter()}
+  </div>`;
+}
+
+function renderToOrIng() {
+  return `<div class="sc">
+    ${secBadge(4, 'Remember TO or Remember -ING?', '5 min')}
+    <div class="es-note">Con <em>remember</em>, el orden de las acciones cambia el significado. Mira qué pasa primero.</div>
+
+    <div class="timeline-wrap">
+      <div class="timeline-card">
+        <div class="timeline-title">remember + to + verb</div>
+        <div class="timeline-row"><span class="tl-chip mem">1 · REMEMBER</span><span class="tl-arrow">→</span><span class="tl-chip do">2 · DO</span></div>
+        <div class="timeline-ex">Remember to lock the office.</div>
+        <div class="timeline-es">Acuérdate de cerrar / No olvides cerrar la oficina. (una tarea, el futuro)</div>
+      </div>
+      <div class="timeline-card">
+        <div class="timeline-title">remember + -ing</div>
+        <div class="timeline-row"><span class="tl-chip do">1 · DO</span><span class="tl-arrow">→</span><span class="tl-chip mem">2 · REMEMBER</span></div>
+        <div class="timeline-ex">I remember locking the office.</div>
+        <div class="timeline-es">Recuerdo haber cerrado la oficina. (un recuerdo del pasado)</div>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-label">📌 Nota</div>
+      <strong>Remind</strong> solo funciona con <strong>to</strong>: <em>remind someone to do</em>.<br>
+      ✗ <em>Remind me sending the report.</em> &nbsp;→&nbsp; ✓ <em>Remind me to send the report.</em>
+    </div>
+
+    ${mistakeBox([
+      ['t1', "I remember to meet her at the conference last year.", "I remember meeting her at the conference last year."],
+      ['t2', "Please remember sending the report by 5.", "Please remember to send the report by 5."],
+    ])}
+
+    ${renderMiniCheck('m3')}
+    ${navFooter()}
+  </div>`;
+}
+
+function renderSummary() {
+  const rows = [
+    ["Recuerdo / Me acuerdo de su nombre", "I remember his name"],
+    ["Acuérdate de enviar el informe", "Remember to send the report"],
+    ["Recuerdo haber enviado el informe", "I remember sending the report"],
+    ["Recuérdame llamar a Ana", "Remind me to call Ana"],
+    ["Recuérdame la reunión", "Remind me about the meeting"],
+    ["Me recuerdas a mi primo", "You remind me of my cousin"],
+    ["Te recuerdo que la reunión es a las 3", "Just a reminder that the meeting is at 3"],
+  ];
+  return `<div class="sc">
+    ${secBadge(5, 'Summary', '3 min')}
+    <div class="es-note">Si tienes dudas, usa esta prueba rápida.</div>
+
+    <div class="test-box">
+      <div class="test-label">The one test · La prueba</div>
+      <div class="test-main">Can you say <strong>"make ___ remember"</strong>? If yes, use <strong>remind</strong>.</div>
+      <div class="test-ex">Can you <s>make me remember</s> to call? → Can you <strong>remind me</strong> to call?</div>
+      <div class="test-ex">This photo <s>makes me remember</s> my trip. → This photo <strong>reminds me of</strong> my trip.</div>
+      <div class="test-ex">I don't know his name. Nobody helps me. → I don't <strong>remember</strong> his name.</div>
+    </div>
+
+    <div class="h-serif">Spanish Bridge · Del español al inglés</div>
+    <div class="data-table-wrap">
+      <div class="data-table-head"><span>Español</span><span>English</span></div>
+      ${rows.map(r => `<div class="data-table-row"><div class="dt-es">${r[0]}</div><div class="dt-en">${r[1]}</div></div>`).join('')}
+    </div>
+    ${navFooter()}
+  </div>`;
+}
+
+function renderPractice() {
+  return `<div class="sc">
+    ${secBadge(6, 'Practice', '6 min')}
+    <div class="es-note">Primero piensa tu respuesta (o dila en voz alta). Después toca la tarjeta para ver la respuesta correcta.</div>
+    ${PRACTICE.map((p,i) => {
+      const id = 'p' + i;
+      return `<div class="pr-card ${revealed[id]?'open':''}" id="rv-${id}" onclick="toggleReveal('${id}')">
+        <div class="pr-top">
+          <span class="pr-num">${i+1}</span>
+          <div>
+            <div class="pr-type">${p.type}</div>
+            <div class="pr-prompt">${p.type==='Translate'?'<em>'+p.prompt+'</em>':p.prompt}</div>
+            <div class="pr-tap">👆 Toca para ver la respuesta</div>
+            <div class="pr-ans">✓ ${p.ans}</div>
+          </div>
+        </div>
+      </div>`;
+    }).join('')}
+    ${navFooter()}
+  </div>`;
+}
+
+function renderFinalQuiz() {
+  return `<div class="sc">
+    ${secBadge(7, 'Final Quiz', '6 min')}
+    ${renderScoredQuiz('final', '¡Pon a prueba lo que aprendiste!', FINAL.length + ' questions · Take your time')}
+    ${navFooter()}
+  </div>`;
+}
+
+
+// ── STEPS · defined last, after all renderers ─────────────
+STEPS = [
+  { label: "1. Try It First", fn: renderTryItFirst },
+  { label: "2. Remember",     fn: renderRemember },
+  { label: "3. Remind",       fn: renderRemind },
+  { label: "4. To or -ing?",  fn: renderToOrIng },
+  { label: "5. Summary",      fn: renderSummary },
+  { label: "6. Practice",     fn: renderPractice },
+  { label: "7. Final Quiz",   fn: renderFinalQuiz },
+];
+RERENDER.pre   = renderTryItFirst;
+RERENDER.m1    = renderRemember;
+RERENDER.m2    = renderRemind;
+RERENDER.m3    = renderToOrIng;
+RERENDER.final = renderFinalQuiz;
+
+// ↑↑↑  LESSON CONTENT END  ↑↑↑
+
+render(); // always last
+</script>
+
+
+<!-- PERMANENT SITE FOOTER -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-credit">
+      Curriculum Developed by &nbsp;<strong>Girish Vijayan</strong>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      <a href="mailto:girish@zenningmyway.com">girish@zenningmyway.com</a>
+    </div>
+    <div class="site-footer-legal">
+      © 2026 Girish Vijayan. All Rights Reserved.
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      All materials in this curriculum are protected by copyright.
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      Unauthorized reproduction, distribution, or adaptation is prohibited.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
